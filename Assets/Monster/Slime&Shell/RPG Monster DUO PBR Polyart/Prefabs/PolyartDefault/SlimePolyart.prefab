@@ -428,7 +428,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3859843a0923abf4ca3f17a767faf55a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MiniEnemy
-  scoreValue: 100
+  scoreValue: 500
 --- !u!135 &4000919702235861759
 SphereCollider:
   m_ObjectHideFlags: 0

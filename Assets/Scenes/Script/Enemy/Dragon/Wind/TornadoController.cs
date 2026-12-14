@@ -3,10 +3,16 @@ using UnityEngine;
 public class TornadoController : MonoBehaviour
 {
     [Header("—³Šª‚Ìİ’è")]
- 
+
+    private Transform windCenter;
+
     [SerializeField] private float windPower = 5.0f;
 
     private GameObject currentTornado;
+    public void SetWindCenter(Transform center)
+    {
+        windCenter = center;
+    }
 
     private void OnTriggerStay(Collider other)
     {
@@ -24,7 +30,7 @@ public class TornadoController : MonoBehaviour
         }
 
         // —³Šª‚Ì’†S‚©‚çŠO‘¤‚Ö‚Ì•ûŒü
-        Vector3 direction = ball.position - transform.position;
+        Vector3 direction = ball.position - windCenter.position;
 
         direction.y = 0.0f;
 
@@ -41,4 +47,5 @@ public class TornadoController : MonoBehaviour
             ForceMode.Acceleration
         );
     }
+
 }
