@@ -1232,6 +1232,7 @@ GameObject:
   - component: {fileID: 425328}
   - component: {fileID: 9581600}
   - component: {fileID: 8846081121365520405}
+  - component: {fileID: 4298619098384627356}
   m_Layer: 0
   m_Name: Green
   m_TagString: Untagged
@@ -1300,6 +1301,28 @@ MonoBehaviour:
   tornadoSpeed: 5
   tornadoCount: 4
   fadeDuration: 2
+--- !u!114 &4298619098384627356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 132738}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce8e1adc5efe34544816c017cdf93d9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DragonHealth
+  maxHP: 100
+  damage: 10
+  hpFill: {fileID: 0}
+  hpPanel: {fileID: 0}
+  dragonColliders:
+  - {fileID: 2057823978848825526}
+  - {fileID: 6465395912024542576}
+  - {fileID: 3549553014920059857}
+  - {fileID: 493677949795450446}
+  - {fileID: 9172879526974201075}
 --- !u!1 &133102
 GameObject:
   m_ObjectHideFlags: 0
